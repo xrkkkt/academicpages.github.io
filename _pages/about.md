@@ -19,9 +19,7 @@ redirect_from:
       <li><a href="mailto:{{ site.author.email | escape }}">Email</a></li>
     </ul>
   </div>
-  <figure class="portrait">
-    <img src="{{ '/images/profile.png' | relative_url }}" alt="Ruikang Xu" width="720" height="720" fetchpriority="high">
-  </figure>
+  <div class="monogram" aria-hidden="true">RX</div>
 </section>
 
 <section class="publications" id="publications" aria-labelledby="publications-heading">

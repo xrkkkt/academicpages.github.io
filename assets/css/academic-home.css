@@ -123,7 +123,8 @@ h1, .section-header h2 { font-family: var(--serif); font-weight: 500; line-heigh
 .experience-list li, .experience-list li:last-child { padding-block: 1rem; }
 .experience-list li:first-child { border-top: 0; }
 .experience-detail { font-size: .93rem; }
-.site-footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .6rem 1rem; border-top: 1px solid var(--line); padding-block: 1.1rem 1.7rem; color: var(--muted); font-size: .8rem; }
+.site-footer { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .6rem 1rem; border-top: 1px solid var(--line); padding-block: 1.1rem 1.7rem; color: var(--muted); font-size: .8rem; }
+.site-traffic img { display: block; height: 1.25rem; width: auto; }
 @media (max-width: 38rem) {
   .wrap { width: calc(100% - 2rem); }
   .intro { grid-template-columns: minmax(0, 1fr); gap: 1.4rem; }

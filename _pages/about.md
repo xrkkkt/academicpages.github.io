@@ -41,22 +41,53 @@ redirect_from:
     <img class="university-logo" src="{{ '/images/academic/zhejiang-university.png' | relative_url }}" alt="Zhejiang University seal" width="96" height="96" loading="lazy">
     <div class="education-content">
       <h3>Zhejiang University <span lang="zh-Hans">浙江大学</span></h3>
-      <ul class="education-list">
+      <ul class="timeline-list">
         <li>
           <div>
             <p><strong>PhD</strong> · Electronic Information, Artificial Intelligence</p>
             <p class="education-zh" lang="zh-Hans">博士 · 电子信息（人工智能）</p>
           </div>
-          <span class="education-years"><time datetime="2026">2026</time>–<time datetime="2031">2031</time></span>
+          <span class="timeline-dates"><time datetime="2026">2026</time>–<time datetime="2031">2031</time></span>
+        </li>
+        <li>
+          <div>
+            <p><strong>Advisor</strong> · <a href="https://hbzju.github.io/">Prof. Haobo Wang</a></p>
+            <p class="education-zh" lang="zh-Hans">导师 · 王皓波</p>
+          </div>
+          <span class="timeline-dates"><time datetime="2025-09">Sep 2025</time>–Present</span>
         </li>
         <li>
           <div>
             <p><strong>Bachelor’s</strong> · Computer Science and Technology</p>
             <p class="education-zh" lang="zh-Hans">本科 · 计算机科学与技术</p>
           </div>
-          <span class="education-years"><time datetime="2022">2022</time>–<time datetime="2026">2026</time></span>
+          <span class="timeline-dates"><time datetime="2022">2022</time>–<time datetime="2026">2026</time></span>
         </li>
       </ul>
     </div>
   </div>
+</section>
+
+<section class="experience" id="experience" aria-labelledby="experience-heading">
+  <div class="section-header">
+    <h2 id="experience-heading">Experience</h2>
+  </div>
+  <ul class="timeline-list experience-list">
+    <li>
+      <div>
+        <p><strong>LLM Algorithm Intern</strong></p>
+        <p class="experience-detail">Kuaishou · E-commerce Technology Department</p>
+        <p class="education-zh" lang="zh-Hans">快手电商技术部 · 大模型算法实习</p>
+      </div>
+      <span class="timeline-dates"><time datetime="2026-03">Mar 2026</time>–Present</span>
+    </li>
+    <li>
+      <div>
+        <p><strong>Research Intern</strong></p>
+        <p class="experience-detail">Zhejiang University · Prof. Haitao Xu’s Research Group</p>
+        <p class="education-zh" lang="zh-Hans">浙江大学 · 许海涛老师课题组</p>
+      </div>
+      <span class="timeline-dates"><time datetime="2025-05">May 2025</time>–<time datetime="2026-06">Jun 2026</time></span>
+    </li>
+  </ul>
 </section>

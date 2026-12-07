@@ -1,36 +1,15 @@
 ---
-layout: archive
-title: "Publications"
+layout: academic-home
+title: Publications
+description: Selected publications by Ruikang Xu, including RaPID at AAAI 2027 and DPScan at NDSS 2027.
 permalink: /publications/
-author_profile: true
+author_profile: false
 ---
+<section class="publications publications-page" aria-labelledby="publications-heading">
+  <div class="section-header">
+    <h1 id="publications-heading">Publications</h1>
+    <a href="{{ site.author.googlescholar | escape }}">Google Scholar <span aria-hidden="true">↗</span></a>
+  </div>
 
-{% if site.author.googlescholar %}
-  <div class="wordwrap">You can also find my articles on <a href="{{site.author.googlescholar}}">my Google Scholar profile</a>.</div>
-{% endif %}
-
-{% include base_path %}
-
-<!-- New style rendering if publication categories are defined -->
-{% if site.publication_category %}
-  {% for category in site.publication_category  %}
-    {% assign title_shown = false %}
-    {% for post in site.publications reversed %}
-      {% if post.category != category[0] %}
-        {% continue %}
-      {% endif %}
-      {% unless title_shown %}
-        <h2>{{ category[1].title }}</h2><hr />
-        {% assign title_shown = true %}
-      {% endunless %}
-      {% include archive-single.html %}
-    {% endfor %}
-  {% endfor %}
-{% else %}
-  {% for post in site.publications reversed %}
-    {% include archive-single.html %}
-  {% endfor %}
-{% endif %}
-
-
-
+  {% include academic-publications.html title_tag="h2" %}
+</section>

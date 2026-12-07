@@ -1,0 +1,27 @@
+{% assign title_tag = include.title_tag | default: 'h3' %}
+<ol class="paper-list">
+{% for paper in site.data.academic_publications %}
+  <li>
+    <article class="paper paper-{{ paper.id }}" id="{{ paper.id }}" aria-labelledby="{{ paper.id }}-title">
+      <div class="paper-venue">
+        <span class="venue-name">{{ paper.venue | escape }}</span>
+        <span class="venue-year">{{ paper.year }}</span>
+      </div>
+      <div class="paper-body">
+        <{{ title_tag }} id="{{ paper.id }}-title">{{ paper.title | escape }}</{{ title_tag }}>
+        <p class="authors">
+        {% for author in paper.authors %}
+          {% assign author_name = author | remove: '*' %}
+          {% if author_name == site.author.name %}<strong>{{ author_name | escape }}</strong>{% else %}{{ author_name | escape }}{% endif %}{% if author != author_name %}<sup>*</sup>{% endif %}{% unless forloop.last %}, {% endunless %}
+        {% endfor %}
+        </p>
+        {% if paper.author_note %}<p class="author-note">* {{ paper.author_note | escape }}</p>{% endif %}
+        <p class="paper-summary">{{ paper.summary | escape }}</p>
+        {% if paper.source_url %}
+          <a class="paper-source" href="{{ paper.source_url | escape }}">{{ paper.source_label | escape }} <span aria-hidden="true">↗</span></a>
+        {% endif %}
+      </div>
+    </article>
+  </li>
+{% endfor %}
+</ol>

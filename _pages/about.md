@@ -1,52 +1,34 @@
 ---
+layout: academic-home
 permalink: /
-title: "Academic Homepage of Ruikang Xu"
-author_profile: true
-redirect_from: 
+title: Ruikang Xu
+description: Ruikang Xu at Zhejiang University. Research on language model reasoning, post-training, and AI-assisted auditing.
+author_profile: false
+redirect_from:
   - /about/
   - /about.html
 ---
-## About Me
+<section class="intro" id="about" aria-labelledby="name">
+  <div class="intro-copy">
+    <h1 id="name">{{ site.author.name | escape }} <span class="name-zh" lang="zh-Hans">徐睿康</span></h1>
+    <p class="affiliation">Computer Science · Zhejiang University</p>
+    <p class="bio">I study how language models learn to reason and how they can help audit real-world systems. My recent work uses annotated evidence to teach rule-based reasoning and language models to detect deceptive interfaces in mobile ads.</p>
+    <ul class="profile-links" aria-label="Academic profiles and contact">
+      <li><a class="primary-link" href="{{ site.author.googlescholar | escape }}">Google Scholar <span aria-hidden="true">↗</span></a></li>
+      <li><a href="https://github.com/{{ site.author.github | escape }}">GitHub <span aria-hidden="true">↗</span></a></li>
+      <li><a href="mailto:{{ site.author.email | escape }}">Email</a></li>
+    </ul>
+  </div>
+  <figure class="portrait">
+    <img src="{{ '/images/profile.png' | relative_url }}" alt="Ruikang Xu" width="720" height="720" fetchpriority="high">
+  </figure>
+</section>
 
-I am Ruikang Xu, a senior undergraduate student majoring in Computer Science and Technology at Zhejiang University (Class of 2022), and I will start my PhD at Zhejiang University in 2026.
+<section class="publications" id="publications" aria-labelledby="publications-heading">
+  <div class="section-header">
+    <h2 id="publications-heading">Selected Publications</h2>
+    <a href="{{ '/publications/' | relative_url }}">Publication list <span aria-hidden="true">→</span></a>
+  </div>
 
-## Research Interests
-
-- Multimodal Large Models
-- Semi-supervised Learning
-- Semantic Segmentation
-- Computer Vision
-- Machine Learning
-
-## Education
-
-### Zhejiang University
-
-- **Major**: Computer Science and Technology
-- **Degree**: Bachelor's Degree (Expected June 2025)
-- **Enrollment**: September 2022
-
-### Zhejiang University
-
-- **Major**: Computer Science and Technology
-- **Degree**: PhD Degree (Expected September 2026)
-
-## Contact
-
-- **Email**: xrk_zjucs@zju.edu.cn
-- **Address**: Zijingang Campus, Zhejiang University, Xihu District, Hangzhou, Zhejiang Province, China
-
-
-## Research Experience
-
-During my undergraduate studies, I participated in several research projects, mainly focusing on computer vision and machine learning. I worked in a laboratory at Zhejiang University on multimodal large models, exploring how to effectively fuse data from different modalities (such as images and text) to improve model performance and generalization ability.
-
-## Academic Homepage
-
-Welcome to my academic homepage to learn about my latest research progress and achievements.
-
----
-
-**Last Updated**: December 2024
-
-*This website is built with the [Academic Pages](https://github.com/academicpages/academicpages.github.io) template*
+  {% include academic-publications.html %}
+</section>

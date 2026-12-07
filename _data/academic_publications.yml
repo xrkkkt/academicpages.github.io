@@ -1,0 +1,33 @@
+- id: rapid
+  title: "RaPID: Rule-Aligned Privileged Information Distillation for Rule-Based Reasoning"
+  venue: AAAI
+  year: 2027
+  authors:
+    - Ruikang Xu*
+    - Jun Zhu*
+    - Mingxuan Xia
+    - Yuhang Yang
+    - Tianyi Chen
+    - Xiangqian Ma
+    - Haobo Wang
+    - Zeyu Liu
+  author_note: Equal contribution
+  summary: "Uses annotated supporting facts and rules to guide token-level distillation, helping language models select relevant evidence during rule-based reasoning."
+
+- id: dpscan
+  title: "DPScan: Knowledge-Augmented LLM-Driven Detection of Dark Patterns in Mobile Ads"
+  venue: NDSS
+  year: 2027
+  authors:
+    - Yuxuan Shang
+    - Haitao Xu
+    - Ruikang Xu
+    - Xingming Chen
+    - Shengdi Jin
+    - Shuai Hao
+    - Chuan Yue
+    - Wenrui Ma
+    - Zhao Li
+  summary: "Uses examples from human auditors to guide language models through mobile apps and detect deceptive ad interfaces across screens and interactions."
+  source_url: https://shhaos.github.io/#research
+  source_label: Publication listing

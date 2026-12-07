@@ -11,7 +11,7 @@ redirect_from:
 <section class="intro" id="about" aria-labelledby="name">
   <div class="intro-copy">
     <h1 id="name">{{ site.author.name | escape }} <span class="name-zh" lang="zh-Hans">徐睿康</span></h1>
-    <p class="affiliation">Computer Science · Zhejiang University</p>
+    <p class="affiliation">PhD student in Artificial Intelligence · Zhejiang University</p>
     <p class="bio">I study how language models learn to reason and how they can help audit real-world systems. My recent work uses annotated evidence to teach rule-based reasoning and language models to detect deceptive interfaces in mobile ads.</p>
     <ul class="profile-links" aria-label="Academic profiles and contact">
       <li><a class="primary-link" href="{{ site.author.googlescholar | escape }}">Google Scholar <span aria-hidden="true">↗</span></a></li>
@@ -25,8 +25,36 @@ redirect_from:
 <section class="publications" id="publications" aria-labelledby="publications-heading">
   <div class="section-header">
     <h2 id="publications-heading">Selected Publications</h2>
-    <a href="{{ '/publications/' | relative_url }}">Publication list <span aria-hidden="true">→</span></a>
   </div>
 
   {% include academic-publications.html %}
+</section>
+
+<section class="education" id="education" aria-labelledby="education-heading">
+  <div class="section-header">
+    <h2 id="education-heading">Education</h2>
+  </div>
+
+  <div class="education-card">
+    <img class="university-logo" src="{{ '/images/academic/zhejiang-university.png' | relative_url }}" alt="Zhejiang University seal" width="96" height="96" loading="lazy">
+    <div class="education-content">
+      <h3>Zhejiang University <span lang="zh-Hans">浙江大学</span></h3>
+      <ul class="education-list">
+        <li>
+          <div>
+            <p><strong>PhD</strong> · Electronic Information, Artificial Intelligence</p>
+            <p class="education-zh" lang="zh-Hans">博士 · 电子信息（人工智能）</p>
+          </div>
+          <span class="education-years"><time datetime="2026">2026</time>–<time datetime="2031">2031</time></span>
+        </li>
+        <li>
+          <div>
+            <p><strong>Bachelor’s</strong> · Computer Science and Technology</p>
+            <p class="education-zh" lang="zh-Hans">本科 · 计算机科学与技术</p>
+          </div>
+          <span class="education-years"><time datetime="2022">2022</time>–<time datetime="2026">2026</time></span>
+        </li>
+      </ul>
+    </div>
+  </div>
 </section>

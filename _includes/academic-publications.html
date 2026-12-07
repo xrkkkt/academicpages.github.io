@@ -3,11 +3,14 @@
 {% for paper in site.data.academic_publications %}
   <li>
     <article class="paper paper-{{ paper.id }}" id="{{ paper.id }}" aria-labelledby="{{ paper.id }}-title">
-      <div class="paper-venue">
-        <span class="venue-name">{{ paper.venue | escape }}</span>
-        <span class="venue-year">{{ paper.year }}</span>
-      </div>
+      {% if paper.figure_alt %}
+        {% assign figure_url = '/images/academic/' | append: paper.id | append: '.webp' | relative_url %}
+        <a class="paper-figure" href="{{ figure_url }}" aria-label="View full-size figure for {{ paper.title | escape }}">
+          <img src="{{ figure_url }}" alt="{{ paper.figure_alt | escape }}" loading="lazy" decoding="async">
+        </a>
+      {% endif %}
       <div class="paper-body">
+        <p class="paper-venue">{{ paper.venue | escape }} {{ paper.year }}</p>
         <{{ title_tag }} id="{{ paper.id }}-title">{{ paper.title | escape }}</{{ title_tag }}>
         <p class="authors">
         {% for author in paper.authors %}

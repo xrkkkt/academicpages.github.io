@@ -1,4 +1,5 @@
 - id: rapid
+  figure_alt: "RaPID training architecture with an evidence-conditioned self-teacher and routing of student rollout tokens."
   title: "RaPID: Rule-Aligned Privileged Information Distillation for Rule-Based Reasoning"
   venue: AAAI
   year: 2027
@@ -15,6 +16,7 @@
   summary: "Uses annotated supporting facts and rules to guide token-level distillation, helping language models select relevant evidence during rule-based reasoning."
 
 - id: dpscan
+  figure_alt: "Two deceptive mobile ad interfaces, one without an exit and one with an unexpected full-screen ad."
   title: "DPScan: Knowledge-Augmented LLM-Driven Detection of Dark Patterns in Mobile Ads"
   venue: NDSS
   year: 2027
@@ -29,5 +31,45 @@
     - Wenrui Ma
     - Zhao Li
   summary: "Uses examples from human auditors to guide language models through mobile apps and detect deceptive ad interfaces across screens and interactions."
-  source_url: https://shhaos.github.io/#research
-  source_label: Publication listing
+
+- id: finmragbench
+  figure_alt: "Comparison of retrieval and reasoning tasks over financial documents, from single-page to cross-document evidence."
+  title: "FinMRAGBench: A Realistic and Complex Benchmark for Multi-Modal RAG in Financial Document Analysis"
+  venue: ACL Findings
+  year: 2026
+  authors:
+    - Shouqing Yang*
+    - Qi Zhang*
+    - Yuhang Yang
+    - Ruikang Xu
+    - Yuwei Hou
+    - Zhulin Jia
+    - Lirong Gao
+    - Haobo Wang
+    - Jinglei Chen
+    - Jiexiang Wang
+    - Sheng Guo
+    - Bo Zheng
+    - Gang Chen
+  author_note: Equal contribution
+  summary: "Benchmarks multimodal retrieval and reasoning over financial annual reports, with questions that require combining evidence across pages and documents."
+  source_url: https://aclanthology.org/2026.findings-acl.187/
+  source_label: Paper
+
+- id: marcon
+  figure_alt: "MarCon illustration of how long-tailed segmentation data can collapse rare-class features and how margin-based separation helps."
+  title: "MarCon: Max-Margin Contrastive Learning for Imbalanced Domain Adaptation Semantic Segmentation"
+  venue: IJCAI
+  year: 2026
+  authors:
+    - Yibo Wang
+    - Ruikang Xu
+    - Guangcheng Zhu
+    - Cheng Peng
+    - Haobo Wang
+    - Runze Wu
+    - Minmin Lin
+    - Changjie Fan
+  summary: "Uses maximum-margin pixel-level contrastive learning and reliability-aware filtering to improve adaptation for rare classes in semantic segmentation."
+  source_url: https://www.ijcai.org/proceedings/2026/556
+  source_label: Paper

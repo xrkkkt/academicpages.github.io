@@ -31,18 +31,18 @@ h1, .section-header h2 { font-family: var(--serif); font-weight: 500; line-heigh
 .name-zh { display: block; margin-top: .75rem; color: var(--accent); font: 560 1.12rem/1.4 var(--sans); letter-spacing: .13em; }
 .affiliation { margin-top: 1rem; color: var(--muted); font-size: .92rem; font-weight: 650; }
 .bio { max-width: 55ch; margin-top: 1rem; font-size: clamp(1rem, 2vw, 1.11rem); }
-.monogram {
-  display: grid;
-  place-items: center;
+.portrait {
+  margin: 0;
+  padding: .38rem;
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: .95rem;
+}
+.portrait img {
+  display: block;
   width: 100%;
-  aspect-ratio: 1;
-  border: 1px solid #cbd8cd;
-  border-radius: 1.2rem;
-  background: linear-gradient(145deg, #edf1e7, #d8e6dd);
-  color: var(--accent);
-  font: 500 clamp(3.5rem, 8vw, 6.2rem)/1 var(--serif);
-  letter-spacing: -.095em;
-  padding-right: .095em;
+  height: auto;
+  border-radius: .6rem;
 }
 .profile-links { display: flex; flex-wrap: wrap; gap: .55rem; padding: 0; margin: 1.55rem 0 0; list-style: none; }
 .profile-links a { display: inline-block; padding: .42rem .82rem; border: 1px solid var(--line); border-radius: .45rem; font-size: .875rem; font-weight: 650; text-decoration: none; }
@@ -117,7 +117,7 @@ h1, .section-header h2 { font-family: var(--serif); font-weight: 500; line-heigh
 @media (max-width: 38rem) {
   .wrap { width: calc(100% - 2rem); }
   .intro { grid-template-columns: minmax(0, 1fr); gap: 1.4rem; }
-  .monogram { display: none; }
+  .portrait { grid-row: 1; width: min(10rem, 100%); }
   .header-row { gap: .65rem; }
   .site-header nav { gap: .75rem; }
   .site-header nav a { font-size: .84rem; }
